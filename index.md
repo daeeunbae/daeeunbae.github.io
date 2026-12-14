@@ -10,15 +10,7 @@ layout: homepage
 
 <hr style="opacity: 0.7;">
 
-{% include_relative _includes/jmp.md %}
-
-<hr style="opacity: 0.7;">
-
-{% include_relative _includes/workingpapers.md %}
-
-<hr style="opacity: 0.7;">
-
-{% include_relative _includes/progress.md %}
+{% include_relative _includes/research.md %}
 
 <hr style="opacity: 0.7;">
 
